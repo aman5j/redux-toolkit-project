@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.navbar {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 20px;
+}
+
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* Logo */
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #111827;
+}
+
+
+.logo img {
+  width: 35px;
+  margin-right: 12px;
+}
+
+
+.logo span {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+
+
+/* Menu */
+
+.nav-menu ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+
+.nav-menu a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+
+.nav-menu a:hover {
+  color: #2563eb;
+}
+
+
+.nav-menu .active {
+  color: #2563eb;
+}
+
+
+
+/* Buttons */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.login-btn {
+  text-decoration: none;
+  color: #374151;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+
+.login-btn:hover {
+  background: #f3f4f6;
+}
+
+
+
+.signup-btn {
+  text-decoration: none;
+  color: white;
+  background: #2563eb;
+
+  padding: 10px 18px;
+  border-radius: 8px;
+
+  transition: 0.3s;
+}
+
+
+.signup-btn:hover {
+  background: #1d4ed8;
+}
+
+
+
+/* Mobile Button */
+
+.menu-btn {
+  display: none;
+
+  border: none;
+  background: transparent;
+
+  font-size: 25px;
+  cursor: pointer;
+}
+
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+  .nav-menu {
+    display:none;
+  }
+
+
+  .menu-btn {
+    display:block;
+  }
+
+
+  .signup-btn,
+  .login-btn {
+    display:none;
+  }
+
+}

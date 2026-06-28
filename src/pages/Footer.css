@@ -1,0 +1,162 @@
+.footer {
+
+  background: white;
+  padding: 40px 20px;
+
+}
+
+
+.footer-container {
+
+  max-width: 1200px;
+  margin: auto;
+
+  text-align: center;
+
+}
+
+
+
+/* Logo */
+
+.footer-logo {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-decoration: none;
+
+  font-size: 28px;
+  font-weight: 700;
+
+  color: #111827;
+
+}
+
+
+.logo-icon {
+
+  width: 35px;
+  height: 35px;
+
+  margin-right: 10px;
+
+}
+
+
+
+/* Description */
+
+.footer-description {
+
+  margin: 25px auto;
+
+  max-width: 600px;
+
+  color: #6b7280;
+
+  font-size: 16px;
+
+  line-height: 1.6;
+
+}
+
+
+
+/* Links */
+
+.footer-links {
+
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 25px;
+
+  list-style: none;
+
+  padding: 0;
+
+  margin: 30px 0;
+
+}
+
+
+
+.footer-links a {
+
+  text-decoration: none;
+
+  color: #111827;
+
+  font-size: 15px;
+
+  transition: .3s;
+
+}
+
+
+
+.footer-links a:hover {
+
+  text-decoration: underline;
+
+  color: #2563eb;
+
+}
+
+
+
+/* Copyright */
+
+.copyright {
+
+  color: #6b7280;
+
+  font-size: 14px;
+
+}
+
+
+
+.copyright a {
+
+  color: #6b7280;
+
+  text-decoration: none;
+
+}
+
+
+
+.copyright a:hover {
+
+  text-decoration: underline;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:600px){
+
+  .footer-links{
+
+    flex-direction: column;
+
+    gap:15px;
+
+  }
+
+
+  .footer-logo{
+
+    font-size:24px;
+
+  }
+
+}

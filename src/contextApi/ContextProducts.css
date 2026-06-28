@@ -1,0 +1,66 @@
+/* Centers the loader on the screen */
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px; /* Adjust as needed */
+  font-family: sans-serif;
+  gap: 15px;
+}
+
+/* The actual spinning wheel */
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f3f3f3; /* Light grey background track */
+  border-top: 5px solid #3498db; /* Blue spinning color */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* The spinning animation logic */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(3600deg); }
+}
+
+.products-container {
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    padding:30px;
+
+}
+
+
+
+/* Tablet */
+
+@media(max-width:1000px){
+
+    .products-container{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+    .products-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
